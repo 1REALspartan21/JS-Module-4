@@ -1,72 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document Module 4 JavaScript FP</title>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Module 4 JavaScript FP reference</title>
     <script src="index.js" defer></script>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body>
-  <section class="landing__container">
-    <div class="nav__row">
-      <div class="nav__wrapper">
-        <img class="nav__img" src="assets/duck_soldiers.jpg" alt="">
-        
-        <nav class="nav__bar">
-          <div class="nav__logo">RAWG</div>
-          <div>
-            <ul class="nav__links">
-                <li><a href="#genres" class="nav__link">Genres</a></li>
-                <li><a href="#library" class="nav__link">Library</a></li>
-                <li> <a href="#find_game" class="nav__link" >Find your game</a></li>
-                <button class="nav__btn">Library</button>
-              </ul>
-            </nav>
-            
-            <h1 class="nav--header word__color">The largest video game database and video game discovery service powered by you!</h1>
-            <h2 class="nav__sub--header word__color">Find your dream games with RAWG!!!</h2>
-            <div class="nav__search">
-              <input class="nav__search--bar" placeholder="game title" type="Search by title or keyword">
-              <button class="nav__search--button">Search</button>
-            </div>
-          </div>
-        </div>      
-        <div class="landing__img--wrapper" >
-          <img class="landing__img" src="assets/fighting_duck.jpg" alt="">
-          <div class="results__container">
-            <div class="user-list">
-              <div class="user">
-                <div class="user-card">
-                    <div class="user-card__container">
-                      <h3>id</h4>
-                        <p><b>name</b> </p>
-                        <p><b>slug</b> </p>
-                        <p><b>games</b> </p>
-                        <p><b>games_count</b> </p>
-                        <p><b>image_background</b> </p>
-                        <p><b>year_end</b> </p>
-                        <p><b>year_start</b> </p>
-                        <p><b>Phone:</b> 0000000000</p>
-                        <p><b>Website:</b> <a href="https://website.website" target="_blank">website.website</a></p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-        </section>
+  <body>
+    <nav>
+      <form class="search-form" id="searchForm">
+        <input class="search-form__input" type="text" id="searchInput" placeholder="Search Movies" required>
+        <button class="search-form__button" type="submit">SEARCH</button>
+      </form>
+    </nav>
 
+    <main>
+      <div class="controls">
+        <p id="resultsInfo">NOW SHOWING: Star Wars</p>
+        <div>
+          <label for="sortSelect">Sort:</label>
+          <select name="" id="sortSelect">
+            <option value="default">Default</option>
+            <option value="a-z">A - Z</option>
+            <option value="z-a">Z - A</option>
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+          </select>
+        </div>
+      </div>
 
-  <section>
-  </section>
-    
+      <div class="movies-grid" id="moviesGrid"></div>
+    </main>
 
-</body>
+    <footer>
+      <p>Created by FES student Jaime Nieto. Powered by OMDBapi.</p>
+    </footer>
 
-
-
-
+  </body>
 </html>
