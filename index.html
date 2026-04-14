@@ -11,18 +11,23 @@
 
   <body>
     <nav>
+      <h1 class="omdbTitle">
+        Browse OMDB Database
+      </h1>
       <form class="search-form" id="searchForm">
-        <input class="search-form__input" type="text" id="searchInput" placeholder="Search Movies" required>
+        <input class="search-form__input" type="text" id="searchInput" placeholder="Search Movies or Shows" required>
         <button class="search-form__button" type="submit">SEARCH</button>
       </form>
     </nav>
 
+
+
     <main>
       <div class="controls">
-        <p id="resultsInfo">NOW SHOWING: Star Wars</p>
+        <p id="resultsInfo">results</p>
         <div>
           <label for="sortSelect">Sort:</label>
-          <select name="" id="sortSelect">
+          <select id="sortSelect">
             <option value="default">Default</option>
             <option value="a-z">A - Z</option>
             <option value="z-a">Z - A</option>
@@ -32,7 +37,9 @@
         </div>
       </div>
 
-      <div class="movies-grid" id="moviesGrid"></div>
+      <div class="movies-grid" id="moviesGrid">
+        
+      </div>
     </main>
 
     <footer>
